@@ -69,4 +69,4 @@ sales-performance-analysis/
 ```
 
 ## 🔗 Links
-- LinkedIn/Portfolio: [add your link here]
+- LinkedIn/Portfolio: [(https://www.linkedin.com/in/afra-shaik-952905328)]
